@@ -50,12 +50,3 @@
 | 🎨 | **[AetherAgency](https://github.com/ChevvyOkK/aether-agency)** <br> [демо →](https://aether-agency-green.vercel.app) | Premium-лендинг диджитал-студии на чистом HTML/CSS/JS без единой npm-зависимости: canvas-частицы, калькулятор стоимости проекта | `HTML5` `CSS3` `Vanilla JS` |
 | 🛒 | **[NexusPC](https://github.com/ChevvyOkK/nexuspc)** <br> [демо →](https://nexuspc-kappa.vercel.app) | E-commerce SPA-прототип: каталог с фильтрами, поиск с автодополнением, корзина на localStorage — вся логика на vanilla JS | `HTML5` `CSS3` `Vanilla JS` |
 | 🧩 | **[portfolio-site](https://github.com/ChevvyOkK/portfolio-site)** <br> [сайт →](https://portfolio-site-tau-three-91.vercel.app) | Этот самый сайт-портфолио — с переключателем перспективы под разных посетителей и полным SSG-рендером | `Next.js` `TypeScript` `Tailwind CSS` |
-
-<br>
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ChevvyOkK&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChevvyOkK&layout=compact&theme=tokyonight&hide_border=true&hide_title=true)
-
-</div>
