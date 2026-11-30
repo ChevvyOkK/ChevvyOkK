@@ -2,7 +2,7 @@
 
 # Привет 👋 Я ChevvyOkK
 
-### Full-stack разработчик — проектирую архитектуру и довожу проекты до продакшена, а не до «почти готово»
+### Backend-разработчик (Node.js / TypeScript), студент 2 курса Technical Computer Science. Делаю серверную часть для GTA 5 RP: RAGE MP, FiveM.
 
 [![Portfolio](https://img.shields.io/badge/Портфолио-portfolio--site--tau--three--91.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-site-tau-three-91.vercel.app)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Chevvyxd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Chevvyxd)
@@ -11,6 +11,15 @@
 </div>
 
 <br>
+
+### 🎮 Проекты для GTA 5 RP
+
+| Проект | Что это |
+|---|---|
+| **[ragemp-rp-server](https://github.com/ChevvyOkK/ragemp-rp-server)** <br> [![CI](https://github.com/ChevvyOkK/ragemp-rp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/ragemp-rp-server/actions/workflows/ci.yml) | Ролевой сервер для RAGE MP на TypeScript: вход, персонажи, инвентарь, банк, работа курьера, админка, серверный античит. Деньги и предметы меняет только сервер; параллельные переводы идут в транзакциях с `SELECT ... FOR UPDATE`, проверено тестами на MariaDB. |
+| **[ragemp-discord-bridge](https://github.com/ChevvyOkK/ragemp-discord-bridge)** <br> [![CI](https://github.com/ChevvyOkK/ragemp-discord-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/ragemp-discord-bridge/actions/workflows/ci.yml) | Discord-бот для RP-сервера: репорты игроков с ответами из Discord, статистика тикетов, ленты античита, привязка аккаунта по коду. Связь с игрой через RabbitMQ: подтверждения, dead-letter очередь, повторная доставка не создаёт дублей. |
+| **[fivem-rp-economy](https://github.com/ChevvyOkK/fivem-rp-economy)** <br> [![CI](https://github.com/ChevvyOkK/fivem-rp-economy/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/fivem-rp-economy/actions/workflows/ci.yml) | Ресурс экономики для FiveM на TypeScript: наличные, банк, предметы и передачи, которые нельзя задюпать. Работает через oxmysql-транзакции, другие ресурсы подключаются через exports, в том числе из Lua. |
+| **[menyoo-map-converter](https://github.com/ChevvyOkK/menyoo-map-converter)** <br> [![CI](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml) | CLI на TypeScript: превращает карты Menyoo (XML `SpoonerPlacements`) в код для FiveM или RAGE MP, а также в JSON. Формат Menyoo разобран и описан в репозитории. |
 
 ### 🛠️ Стек
 
@@ -33,6 +42,20 @@
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
+**Игровой бэкенд и инфраструктура**
+&nbsp;![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![RAGE MP](https://img.shields.io/badge/-RAGE%20MP-000000?style=flat-square)
+![FiveM](https://img.shields.io/badge/-FiveM-F40552?style=flat-square)
+![Kysely](https://img.shields.io/badge/-Kysely-1F2937?style=flat-square)
+![oxmysql](https://img.shields.io/badge/-oxmysql-2A2A2A?style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![discord.js](https://img.shields.io/badge/-discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Vue 3](https://img.shields.io/badge/-Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+_RAGE MP и FiveM: серверный код на TypeScript; FiveM-ресурсы могут отдавать экспорты для Lua._
+
 **Инструменты**
 &nbsp;![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -40,7 +63,16 @@
 
 <br>
 
-### 🚀 Проекты
+### 🧭 Как я пишу код
+
+- **Слои:** `events → service → repository`. Обработчики событий тонкие, бизнес-правила не зависят от игрового API и покрыты юнит-тестами, SQL живёт только в репозиториях.
+- **Защита от дюпа:** деньги и предметы меняются в транзакциях, с блокировками строк или условными `UPDATE`. Целостность проверяют интеграционные тесты на настоящей MariaDB, которые шлют запросы параллельно.
+- **Клиенту не доверяем:** сервер сам проверяет аргументы, диапазоны и права, входящие события ограничены rate limit.
+- **Документация:** в каждом проекте есть README и заметки к собеседованию с разбором решений и ограничений.
+
+<br>
+
+### 🧩 Другие проекты
 
 | | Проект | Что это | Стек |
 |---|---|---|---|
