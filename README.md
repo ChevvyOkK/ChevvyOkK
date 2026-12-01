@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=6366F1&center=true&vCenter=true&width=620&lines=Серверная+часть+для+GTA+5+RP;Транзакции%2C+блокировки%2C+защита+от+дюпа;Тесты+на+настоящих+MariaDB+и+RabbitMQ)](https://github.com/ChevvyOkK)
 
-[![Portfolio](https://img.shields.io/badge/Портфолио-portfolio--site--tau--three--91.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-site-tau-three-91.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Портфолио-chevvvkk.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://chevvvkk.vercel.app)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Chevvyxd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Chevvyxd)
 [![Email](https://img.shields.io/badge/Email-paveldounar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paveldounar@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ChevvyOkK-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChevvyOkK)
@@ -111,4 +111,4 @@ CLI: превращает карты Menyoo (XML `SpoonerPlacements`) в код 
 | **[EvoSim](https://github.com/ChevvyOkK/evosim)** ([демо](https://evosim-chevvy-okda.vercel.app))                          | Симулятор искусственной жизни: генетический алгоритм и нейросети на Rust в WebAssembly          | Rust, WebAssembly, React            |
 | **[AetherAgency](https://github.com/ChevvyOkK/aether-agency)** ([демо](https://aether-agency-green.vercel.app))            | Лендинг диджитал-студии на чистом HTML/CSS/JS: canvas-частицы, калькулятор стоимости            | HTML, CSS, JS                       |
 | **[NexusPC](https://github.com/ChevvyOkK/nexuspc)** ([демо](https://nexuspc-kappa.vercel.app))                             | E-commerce прототип: каталог с фильтрами, поиск, корзина на localStorage                        | HTML, CSS, JS                       |
-| **[portfolio-site](https://github.com/ChevvyOkK/portfolio-site)** ([сайт](https://portfolio-site-tau-three-91.vercel.app)) | Мой сайт-портфолио с переключателем перспективы и SSG-рендером                                  | Next.js, TypeScript, Tailwind CSS   |
+| **[portfolio-site](https://github.com/ChevvyOkK/portfolio-site)** ([сайт](https://chevvvkk.vercel.app)) | Мой сайт-портфолио с переключателем перспективы и SSG-рендером                                  | Next.js, TypeScript, Tailwind CSS   |
