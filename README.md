@@ -4,20 +4,21 @@
 
 ### Backend-разработчик · Node.js / TypeScript · GTA 5 RP (RAGE MP, FiveM)
 
-Студент Technical Computer Science, Politechnika Wrocławska · Английский: B2+
+Студент 2 курса Technical Computer Science, Politechnika Wrocławska · Английский: B2+
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=6366F1&center=true&vCenter=true&width=620&lines=Серверная+часть+для+GTA+5+RP;Транзакции%2C+блокировки%2C+защита+от+дюпа;Тесты+на+настоящих+MariaDB+и+RabbitMQ)](https://github.com/ChevvyOkK)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Серверная+часть+для+GTA+5+RP;Транзакции%2C+блокировки%2C+защита+от+дюпа;483+теста+на+настоящих+MariaDB%2C+Redis+и+RabbitMQ)](https://github.com/ChevvyOkK)
 
-[![Portfolio](https://img.shields.io/badge/Портфолио-chevvvkk.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://chevvvkk.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Портфолио-chevvvkk.vercel.app-FFB224?style=for-the-badge&logo=vercel&logoColor=black)](https://chevvvkk.vercel.app)
+[![CV RU](https://img.shields.io/badge/CV-RU%20PDF-3BE8C6?style=for-the-badge&logo=readme&logoColor=black)](https://github.com/ChevvyOkK/ChevvyOkK/blob/master/cv/Pavel_Dounar_CV_RU.pdf)
+[![CV EN](https://img.shields.io/badge/CV-EN%20PDF-3BE8C6?style=for-the-badge&logo=readme&logoColor=black)](https://github.com/ChevvyOkK/ChevvyOkK/blob/master/cv/Pavel_Dounar_CV_EN.pdf)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Chevvyxd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Chevvyxd)
 [![Email](https://img.shields.io/badge/Email-paveldounar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paveldounar@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ChevvyOkK-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChevvyOkK)
 
 </div>
 
-## Главные проекты
+## Главные проекты (GTA 5 RP / Backend)
 
-Все четыре про серверную часть GTA 5 RP; у каждого есть CI, тесты и заметки к собеседованию.
+Пять репозиториев про серверную часть GTA 5 RP; у каждого есть CI, тесты на настоящих БД/брокере и заметки к собеседованию.
 
 <table>
 <tr>
@@ -25,7 +26,7 @@
 
 **[ragemp-rp-server](https://github.com/ChevvyOkK/ragemp-rp-server)**
 
-Ролевой сервер для RAGE MP: вход, персонажи, инвентарь, банк, работа курьера, админка, серверный античит. Деньги и предметы не дюпаются: транзакции с `SELECT ... FOR UPDATE`, журнал денег, тесты на MariaDB.
+Ролевой сервер для RAGE MP: вход, персонажи, инвентарь, банк, работа курьера, админка, тюрьма, серверный античит и Vue 3 CEF. Деньги и предметы не дюпаются: `SELECT ... FOR UPDATE`, журнал денег, 239 unit + 44 integration теста.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
@@ -37,9 +38,25 @@
 </td>
 <td width="50%" valign="top">
 
+**[ragemp-admin-panel](https://github.com/ChevvyOkK/ragemp-admin-panel)**
+
+Веб-панель администрирования и аналитика экономики поверх БД `ragemp-rp-server`: вход по JWT в `httpOnly`-cookie с RBAC 1–3, поиск и досье игрока, санкции (`kick`, `ban`, `jail`, `unjail`, `givemoney`) в транзакциях и команды в игру через RabbitMQ, живая SQL-сверка расхождений.
+
+![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Vue 3](https://img.shields.io/badge/-Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+
+[![CI](https://github.com/ChevvyOkK/ragemp-admin-panel/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/ragemp-admin-panel/actions/workflows/ci.yml)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **[ragemp-discord-bridge](https://github.com/ChevvyOkK/ragemp-discord-bridge)**
 
-Discord-бот для RP-сервера: репорты с ответами в игру, статистика тикетов, ленты античита, привязка аккаунта. Связь через RabbitMQ: подтверждения, dead-letter очередь, повторная доставка не создаёт дублей.
+Discord-бот для RP-сервера: репорты с ответами в игру, статистика тикетов, ленты античита, привязка аккаунта. Связь через RabbitMQ: подтверждения, dead-letter очередь, идемпотентность в SQL; 79 unit + 27 integration тестов.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![discord.js](https://img.shields.io/badge/-discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)
@@ -49,13 +66,11 @@ Discord-бот для RP-сервера: репорты с ответами в �
 [![CI](https://github.com/ChevvyOkK/ragemp-discord-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/ragemp-discord-bridge/actions/workflows/ci.yml)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[fivem-rp-economy](https://github.com/ChevvyOkK/fivem-rp-economy)**
 
-Ресурс экономики для FiveM: наличные, банк, предметы и передачи, которые нельзя задюпать. Работает через oxmysql-транзакции, другие ресурсы подключаются через exports, в том числе из Lua.
+Ресурс экономики для FiveM: наличные, банк, предметы и передачи, которые нельзя задюпать. Работает через `oxmysql`-транзакции, другие ресурсы подключаются через exports, в том числе из Lua; 35 unit + 17 integration тестов.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![oxmysql](https://img.shields.io/badge/-oxmysql-2A2A2A?style=flat-square)
@@ -65,17 +80,11 @@ Discord-бот для RP-сервера: репорты с ответами в �
 [![CI](https://github.com/ChevvyOkK/fivem-rp-economy/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/fivem-rp-economy/actions/workflows/ci.yml)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-**[menyoo-map-converter](https://github.com/ChevvyOkK/menyoo-map-converter)**
-
-CLI: превращает карты Menyoo (XML `SpoonerPlacements`) в код для FiveM или RAGE MP, а также в JSON. Формат Menyoo разобран и описан в репозитории.
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-
-[![CI](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml)
+**[menyoo-map-converter](https://github.com/ChevvyOkK/menyoo-map-converter)** — CLI: превращает карты Menyoo (XML `SpoonerPlacements`) в код для FiveM или RAGE MP, а также в JSON. Формат Menyoo разобран по исходникам, 24 теста. [![CI](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml)
 
 </td>
 </tr>
@@ -84,7 +93,7 @@ CLI: превращает карты Menyoo (XML `SpoonerPlacements`) в код 
 ## Как я пишу код
 
 - **Слои:** `events → service → repository`. Обработчики событий тонкие, бизнес-правила не зависят от игрового API и покрыты юнит-тестами, SQL живёт только в репозиториях.
-- **Защита от дюпа:** деньги и предметы меняются в транзакциях, с блокировками строк или условными `UPDATE`. Целостность проверяют интеграционные тесты на настоящей MariaDB, которые шлют запросы параллельно.
+- **Защита от дюпа:** деньги и предметы меняются в транзакциях, с блокировками строк в фиксированном порядке или условными `UPDATE`. Целостность проверяют интеграционные тесты на настоящей MariaDB, которые шлют запросы параллельно.
 - **Клиенту не доверяем:** сервер сам проверяет аргументы, диапазоны и права, входящие события ограничены rate limit.
 - **Документация:** в каждом проекте есть README и заметки к собеседованию с разбором решений и ограничений.
 
@@ -104,11 +113,11 @@ CLI: превращает карты Menyoo (XML `SpoonerPlacements`) в код 
 
 ## Другие проекты
 
-| Проект                                                                                                                     | Что это                                                                                         | Стек                                |
-| -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- | ----------------------------------- |
-| **[DevFlow Studio](https://github.com/ChevvyOkK/devflow-studio)** ([релиз](https://github.com/ChevvyOkK/devflow-studio/releases/tag/v0.1.0)) | Desktop-планировщик задач, заметок и кода: автосохранение в SQLite, полнотекстовый поиск, undo/redo | C++20, Qt 6, SQLite                |
-| **[SkillForge](https://github.com/ChevvyOkK/skillforge)** ([демо](https://skillforge-rouge-six.vercel.app))                | Сервис дорожных карт обучения: JWT в httpOnly-cookie, ротация refresh-токенов, rate limiting    | Next.js, NestJS, PostgreSQL, Prisma |
-| **[EvoSim](https://github.com/ChevvyOkK/evosim)** ([демо](https://evosim-chevvy-okda.vercel.app))                          | Симулятор искусственной жизни: генетический алгоритм и нейросети на Rust в WebAssembly          | Rust, WebAssembly, React            |
-| **[AetherAgency](https://github.com/ChevvyOkK/aether-agency)** ([демо](https://aether-agency-green.vercel.app))            | Лендинг диджитал-студии на чистом HTML/CSS/JS: canvas-частицы, калькулятор стоимости            | HTML, CSS, JS                       |
-| **[NexusPC](https://github.com/ChevvyOkK/nexuspc)** ([демо](https://nexuspc-kappa.vercel.app))                             | E-commerce прототип: каталог с фильтрами, поиск, корзина на localStorage                        | HTML, CSS, JS                       |
-| **[portfolio-site](https://github.com/ChevvyOkK/portfolio-site)** ([сайт](https://chevvvkk.vercel.app)) | Мой сайт-портфолио с переключателем перспективы и SSG-рендером                                  | Next.js, TypeScript, Tailwind CSS   |
+| Проект | Что это | Стек |
+| --- | --- | --- |
+| **[DevFlow Studio](https://github.com/ChevvyOkK/devflow-studio)** ([релиз](https://github.com/ChevvyOkK/devflow-studio/releases/tag/v0.1.0)) | Desktop-планировщик задач, заметок и кода: автосохранение в SQLite, полнотекстовый поиск, undo/redo | C++20, Qt 6, SQLite |
+| **[SkillForge](https://github.com/ChevvyOkK/skillforge)** ([демо](https://skillforge-rouge-six.vercel.app)) | Сервис дорожных карт обучения: JWT в httpOnly-cookie, ротация refresh-токенов, rate limiting | Next.js, NestJS, PostgreSQL, Prisma |
+| **[EvoSim](https://github.com/ChevvyOkK/evosim)** ([демо](https://evosim-chevvy-okda.vercel.app)) | Симулятор искусственной жизни: генетический алгоритм и нейросети на Rust в WebAssembly | Rust, WebAssembly, React |
+| **[SwarmArena](https://github.com/ChevvyOkK/swarm-arena-server)** | Мультиплеерный real-time сервер: axum, WebSocket, авторитетный тик 20 Гц | Rust, axum, WebSocket |
+| **[statusforge](https://github.com/ChevvyOkK/statusforge)** | Serverless статус-страница: проверки по cron в GitHub Actions, git как хранилище | JavaScript, GitHub Actions |
+| **[portfolio-site](https://github.com/ChevvyOkK/portfolio-site)** ([сайт](https://chevvvkk.vercel.app)) | Сайт-портфолио с процедурной 3D-топологией, интерактивным разбором антидюпа и SSG (RU/EN) | Next.js, Three.js, Tailwind CSS |
