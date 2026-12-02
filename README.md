@@ -2,11 +2,11 @@
 
 # Павел Довнар (Pavel Dounar)
 
-### Backend-разработчик · Node.js / TypeScript · GTA 5 RP (RAGE MP, FiveM)
+### Backend-разработчик · Node.js / TypeScript · игровые серверы и распределённые системы
 
 Студент 2 курса Technical Computer Science, Politechnika Wrocławska · Английский: B2+
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Серверная+часть+для+GTA+5+RP;Транзакции%2C+блокировки%2C+защита+от+дюпа;483+теста+на+настоящих+MariaDB%2C+Redis+и+RabbitMQ)](https://github.com/ChevvyOkK)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Backend+и+игровые+серверы;Транзакции%2C+очереди%2C+защита+от+дюпа;1120+тестов+в+CI+на+настоящих+БД+и+брокерах)](https://github.com/ChevvyOkK)
 
 [![Portfolio](https://img.shields.io/badge/Портфолио-chevvvkk.vercel.app-FFB224?style=for-the-badge&logo=vercel&logoColor=black)](https://chevvvkk.vercel.app)
 [![CV RU](https://img.shields.io/badge/CV-RU%20PDF-3BE8C6?style=for-the-badge&logo=readme&logoColor=black)](https://github.com/ChevvyOkK/ChevvyOkK/blob/master/cv/Pavel_Dounar_CV_RU.pdf)
@@ -16,17 +16,30 @@
 
 </div>
 
-## Главные проекты (GTA 5 RP / Backend)
+## Главные проекты
 
-Пять репозиториев про серверную часть GTA 5 RP; у каждого есть CI, тесты на настоящих БД/брокере и заметки к собеседованию.
+У каждого есть CI, тесты на настоящих БД и брокерах и заметки к собеседованию с разбором решений.
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+**[HookFlow](https://github.com/ChevvyOkK/hookflow)** — платформа надёжной доставки webhooks (B2B SaaS для разработчиков). Мультиарендность, API-ключи, transactional outbox на PostgreSQL, доставка с HMAC-подписью, ретраи через TTL-очереди RabbitMQ и dead-letter, защита от SSRF, rate limits на Redis, дашборд на Next.js. Замер в CI: 250 сообщений/с, p95 «принято → доставлено» 259 мс без потерь и дублей; 199 unit + 150 integration + 2 E2E теста.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
 **[ragemp-rp-server](https://github.com/ChevvyOkK/ragemp-rp-server)**
 
-Ролевой сервер для RAGE MP: вход, персонажи, инвентарь, банк, работа курьера, админка, тюрьма, серверный античит и Vue 3 CEF. Деньги и предметы не дюпаются: `SELECT ... FOR UPDATE`, журнал денег, 239 unit + 44 integration теста.
+Ролевой сервер для RAGE MP: вход, персонажи, инвентарь, банк, работа курьера, админка, тюрьма, серверный античит и Vue 3 CEF. Деньги и предметы не дюпаются: `SELECT ... FOR UPDATE`, журнал денег, 244 unit + 44 integration теста. Хеширование паролей вынесено в пул worker threads после того, как [нагрузочный тест](https://github.com/ChevvyOkK/rp-loadtest) показал p95 190 мс из-за bcrypt в основном потоке.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
@@ -82,6 +95,26 @@ Discord-бот для RP-сервера: репорты с ответами в �
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+**[fivem-rp-inventory](https://github.com/ChevvyOkK/fivem-rp-inventory)**
+
+Серверный инвентарь для FiveM: слоты, вес, стаки, багажники и хранилища. Каждая операция в одной транзакции с блокировками по id и версией инвентаря; тест «20 одновременных перемещений не создают предметов»; 79 unit + 38 integration тестов.
+
+[![CI](https://github.com/ChevvyOkK/fivem-rp-inventory/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/fivem-rp-inventory/actions/workflows/ci.yml)
+
+</td>
+<td width="50%" valign="top">
+
+**[rp-loadtest](https://github.com/ChevvyOkK/rp-loadtest)**
+
+Нагрузочный тест бэкенда RP-сервера: виртуальные игроки по YAML-сценариям, p50/p95/p99, проверка денежного инварианта после прогона. Нашёл узкое место с bcrypt, исправление перенесено в сервер. 39 unit + 2 integration теста.
+
+[![CI](https://github.com/ChevvyOkK/rp-loadtest/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/rp-loadtest/actions/workflows/ci.yml)
+
+</td>
+</tr>
+<tr>
 <td colspan="2" valign="top">
 
 **[menyoo-map-converter](https://github.com/ChevvyOkK/menyoo-map-converter)** — CLI: превращает карты Menyoo (XML `SpoonerPlacements`) в код для FiveM или RAGE MP, а также в JSON. Формат Menyoo разобран по исходникам, 24 теста. [![CI](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/ChevvyOkK/menyoo-map-converter/actions/workflows/ci.yml)
@@ -119,5 +152,8 @@ Discord-бот для RP-сервера: репорты с ответами в �
 | **[SkillForge](https://github.com/ChevvyOkK/skillforge)** ([демо](https://skillforge-rouge-six.vercel.app)) | Сервис дорожных карт обучения: JWT в httpOnly-cookie, ротация refresh-токенов, rate limiting | Next.js, NestJS, PostgreSQL, Prisma |
 | **[EvoSim](https://github.com/ChevvyOkK/evosim)** ([демо](https://evosim-chevvy-okda.vercel.app)) | Симулятор искусственной жизни: генетический алгоритм и нейросети на Rust в WebAssembly | Rust, WebAssembly, React |
 | **[SwarmArena](https://github.com/ChevvyOkK/swarm-arena-server)** | Мультиплеерный real-time сервер: axum, WebSocket, авторитетный тик 20 Гц | Rust, axum, WebSocket |
+| **[Glowshard](https://github.com/ChevvyOkK/glowshard)** | Браузерный рогалик: волны, босс, ежедневный забег по общему сиду, детерминированная симуляция; 57 тестов | TypeScript, Canvas, WebAudio |
+| **[rp-anticheat-analytics](https://github.com/ChevvyOkK/rp-anticheat-analytics)** | События античита из RabbitMQ в ClickHouse, правила аномалий, дашборд | Fastify, ClickHouse, Vue 3 |
+| **[rp-server-manager](https://github.com/ChevvyOkK/rp-server-manager)** | Десктоп-менеджер игрового сервера: процесс, логи, конфиг, бэкапы БД | Tauri 2, Rust, Vue 3 |
 | **[statusforge](https://github.com/ChevvyOkK/statusforge)** | Serverless статус-страница: проверки по cron в GitHub Actions, git как хранилище | JavaScript, GitHub Actions |
 | **[portfolio-site](https://github.com/ChevvyOkK/portfolio-site)** ([сайт](https://chevvvkk.vercel.app)) | Сайт-портфолио с процедурной 3D-топологией, интерактивным разбором антидюпа и SSG (RU/EN) | Next.js, Three.js, Tailwind CSS |
