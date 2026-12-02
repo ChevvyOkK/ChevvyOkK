@@ -6,7 +6,7 @@
 
 Студент 2 курса Technical Computer Science, Politechnika Wrocławska · Английский: B2+
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Backend+и+игровые+серверы;Транзакции%2C+очереди%2C+защита+от+дюпа;1120+тестов+в+CI+на+настоящих+БД+и+брокерах)](https://github.com/ChevvyOkK)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Backend+и+игровые+серверы;Транзакции%2C+очереди%2C+защита+от+дюпа;1214+тестов+в+CI+на+настоящих+БД+и+брокерах)](https://github.com/ChevvyOkK)
 
 [![Portfolio](https://img.shields.io/badge/Портфолио-chevvvkk.vercel.app-FFB224?style=for-the-badge&logo=vercel&logoColor=black)](https://chevvvkk.vercel.app)
 [![CV RU](https://img.shields.io/badge/CV-RU%20PDF-3BE8C6?style=for-the-badge&logo=readme&logoColor=black)](https://github.com/ChevvyOkK/ChevvyOkK/blob/master/cv/Pavel_Dounar_CV_RU.pdf)
@@ -31,6 +31,16 @@
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[MiniScript](https://github.com/ChevvyOkK/miniscript)** — свой язык программирования на C++20: лексер, парсер с восстановлением после ошибок, интерпретатор по дереву и компилятор в байткод со стековой VM, замыкания через upvalues, сборщик мусора mark-and-sweep с режимом стресс-теста. CI на gcc, clang и MSVC плюс ASan/UBSan/LSan. VM быстрее интерпретатора по дереву в 2.5–4.3 раза (fib(30): 644 → 149 мс); 94 теста.
+
+![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 
 </td>
 </tr>
