@@ -6,7 +6,7 @@
 
 Студент 2 курса Technical Computer Science, Politechnika Wrocławska · Английский: B2+
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Backend+и+игровые+серверы;Транзакции%2C+очереди%2C+защита+от+дюпа;1214+тестов+в+CI+на+настоящих+БД+и+брокерах)](https://github.com/ChevvyOkK)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&color=FFB224&center=true&vCenter=true&width=640&lines=Backend+и+игровые+серверы;Транзакции%2C+очереди%2C+защита+от+дюпа;1352+теста+в+CI+на+настоящих+БД+и+брокерах)](https://github.com/ChevvyOkK)
 
 [![Portfolio](https://img.shields.io/badge/Портфолио-chevvvkk.vercel.app-FFB224?style=for-the-badge&logo=vercel&logoColor=black)](https://chevvvkk.vercel.app)
 [![CV RU](https://img.shields.io/badge/CV-RU%20PDF-3BE8C6?style=for-the-badge&logo=readme&logoColor=black)](https://github.com/ChevvyOkK/ChevvyOkK/blob/master/cv/Pavel_Dounar_CV_RU.pdf)
@@ -41,6 +41,16 @@
 
 ![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/-CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[SwarmArena 2.0 · netcode](https://github.com/ChevvyOkK/swarm-arena-netcode)** — авторитарный игровой сервер на C++20 поверх UDP: свой протокол с последовательностями и подтверждениями, handshake с challenge-токеном, дельта-снапшоты, поток сети и поток симуляции через lock-free SPSC-очереди. Боты с предсказанием и сверкой, интерполяцией и компенсацией лага; тесты сходимости при 0/5/20% потерь пакетов. Бенчмарк в CI: 500 ботов, тик p99 3.6 мс из бюджета 33 мс; 31 тест, сборки gcc/clang/MSVC + ASan/UBSan/TSan.
+
+![C++](https://img.shields.io/badge/-C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![UDP](https://img.shields.io/badge/-UDP-555555?style=flat-square)
 
 </td>
 </tr>
@@ -161,7 +171,7 @@ Discord-бот для RP-сервера: репорты с ответами в �
 | **[DevFlow Studio](https://github.com/ChevvyOkK/devflow-studio)** ([релиз](https://github.com/ChevvyOkK/devflow-studio/releases/tag/v0.1.0)) | Desktop-планировщик задач, заметок и кода: автосохранение в SQLite, полнотекстовый поиск, undo/redo | C++20, Qt 6, SQLite |
 | **[SkillForge](https://github.com/ChevvyOkK/skillforge)** ([демо](https://skillforge-rouge-six.vercel.app)) | Сервис дорожных карт обучения: JWT в httpOnly-cookie, ротация refresh-токенов, rate limiting | Next.js, NestJS, PostgreSQL, Prisma |
 | **[EvoSim](https://github.com/ChevvyOkK/evosim)** ([демо](https://evosim-chevvy-okda.vercel.app)) | Симулятор искусственной жизни: генетический алгоритм и нейросети на Rust в WebAssembly | Rust, WebAssembly, React |
-| **[SwarmArena](https://github.com/ChevvyOkK/swarm-arena-server)** | Мультиплеерный real-time сервер: axum, WebSocket, авторитетный тик 20 Гц | Rust, axum, WebSocket |
+| **[SwarmArena (v1)](https://github.com/ChevvyOkK/swarm-arena-server)** | Первая версия арены: axum, WebSocket, авторитетный тик 20 Гц | Rust, axum, WebSocket |
 | **[Glowshard](https://github.com/ChevvyOkK/glowshard)** | Браузерный рогалик: волны, босс, ежедневный забег по общему сиду, детерминированная симуляция; 57 тестов | TypeScript, Canvas, WebAudio |
 | **[rp-anticheat-analytics](https://github.com/ChevvyOkK/rp-anticheat-analytics)** | События античита из RabbitMQ в ClickHouse, правила аномалий, дашборд | Fastify, ClickHouse, Vue 3 |
 | **[rp-server-manager](https://github.com/ChevvyOkK/rp-server-manager)** | Десктоп-менеджер игрового сервера: процесс, логи, конфиг, бэкапы БД | Tauri 2, Rust, Vue 3 |
