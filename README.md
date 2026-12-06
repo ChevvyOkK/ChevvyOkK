@@ -4,7 +4,7 @@
 
 I build services where consistency, concurrency, and failure recovery matter. I study Technical Computer Science at Wrocław University of Science and Technology.
 
-[Portfolio](https://chevvvkk.vercel.app/en) · [Project catalog](https://chevvvkk.vercel.app/en/projects) · [English CV](./cv/Pavel_Dounar_CV_EN.pdf) · [Russian CV](./cv/Pavel_Dounar_CV_RU.pdf)
+[Portfolio](https://chevvvkk.vercel.app/en) · [Project catalog](https://chevvvkk.vercel.app/en/projects) · [English CV](./cv/Pavel_Dounar_CV_EN.pdf) · [Russian CV](./cv/Pavel_Dounar_CV_RU.pdf) · [CV — Systems (EN)](./cv/Pavel_Dounar_CV_Systems_EN.pdf)
 
 ## Selected engineering work
 
